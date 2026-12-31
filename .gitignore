@@ -1,0 +1,14 @@
+node_modules/
+dist/
+dist-server/
+.wwebjs_auth/
+.wwebjs_cache/
+.baileys_auth/
+server/data/
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-*
+.env
+.env.local
+*.tsbuildinfo
